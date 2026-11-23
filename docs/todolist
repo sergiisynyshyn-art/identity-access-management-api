@@ -140,3 +140,12 @@ dia 16
 ⬜ Validar credenciales
 ⬜ Devolver respuesta de login
 commit
+dia 19
+✅ Crear index.html
+✅ Crear register.html
+✅ Crear login.html
+✅ Configurar navegación entre páginas
+✅ Entender por qué aparecía 401
+✅ Permitir acceso a páginas públicas
+✅ Aprender requestMatchers()
+✅ Aprender diferencia entre recurso estático y endpoint
