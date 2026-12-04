@@ -74,6 +74,7 @@
                 onclick="registerUser()">
             Register
         </button>
+        <p id="message"></p>
 
     </form>
 
@@ -102,9 +103,13 @@
             }
         );
 
-        const data = await response.text();
+        const data = await response.json();
 
-        alert(data);
+        document.getElementById("message").innerText =
+            "Usuario creado correctamente: " + data.email;
+
+        document.getElementById("email").value = "";
+        document.getElementById("password").value = "";
     }
 
 </script>

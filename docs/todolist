@@ -149,3 +149,25 @@ dia 19
 ✅ Permitir acceso a páginas públicas
 ✅ Aprender requestMatchers()
 ✅ Aprender diferencia entre recurso estático y endpoint
+
+dia 20
+✅ Entender dónde está la conexión Frontend ↔ Backend
+✅ Identificar que fetch() sustituye a Postman
+✅ Revisar el flujo completo de Register
+✅ Aprender qué es fetch()
+✅ Aprender qué hace JSON.stringify()
+✅ Aprender qué devuelve response.json()
+✅ Entender async / await mejor
+✅ register.html conectado a /api/auth/register
+✅ Registrar usuarios desde navegador
+✅ Verificar usuarios en PostgreSQL
+✅ Confirmar integración completa Frontend → Backend
+✅ Mostrar mensaje de éxito en la página
+✅ Sustituir alert() por mensaje visual
+✅ Limpiar formulario tras registro
+✅ Qué es el DOM
+✅ Qué hace getElementById()
+✅ Qué es .value
+✅ Qué es .innerText
+✅ Diferencia entre HTML y Backend
+✅ Punto exacto donde Frontend conecta con Backend
