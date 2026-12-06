@@ -171,3 +171,18 @@ dia 20
 ✅ Qué es .innerText
 ✅ Diferencia entre HTML y Backend
 ✅ Punto exacto donde Frontend conecta con Backend
+dia 21
+fase1
+⬜ Revisar LoginResponse
+⬜ Revisar LoginRequest
+⬜ Verificar LoginUserUseCaseImpl
+f2
+⬜ Conectar login.html con backend
+⬜ Crear loginUser()
+⬜ Llamar a fetch("/api/auth/login")
+f3
+⬜ Mostrar respuesta en pantalla
+⬜ Probar credenciales válidas
+⬜ Probar password incorrecta
+f4
+⬜ Mejorar mensajes de error
