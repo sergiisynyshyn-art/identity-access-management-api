@@ -186,3 +186,13 @@ f3
 ⬜ Probar password incorrecta
 f4
 ⬜ Mejorar mensajes de error
+dia 22
+⬜ Crear PasswordConfig
+⬜ Crear bean BCryptPasswordEncoder
+⬜ Inyectar PasswordEncoder en RegisterUserUseCaseImpl
+⬜ Encriptar password al guardar
+⬜ Inyectar PasswordEncoder en LoginUserUseCaseImpl
+⬜ Sustituir equals() por matches()
+⬜ Probar register
+⬜ Ver hash en PostgreSQL
+⬜ Probar login

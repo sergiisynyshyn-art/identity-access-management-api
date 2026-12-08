@@ -106,6 +106,17 @@
 
         const data = await response.json();
 
+        if (!response.ok) {
+
+            const error = await response.text();
+
+            document.getElementById("message").innerText =
+                error;
+
+            return;
+        }
+
+
         document.getElementById("message").innerText =
             "Bienvenido " + data.email;
     }

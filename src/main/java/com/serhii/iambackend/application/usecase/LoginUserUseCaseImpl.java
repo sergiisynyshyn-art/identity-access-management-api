@@ -4,15 +4,18 @@ import com.serhii.iambackend.application.dto.LoginRequest;
 import com.serhii.iambackend.application.dto.LoginResponse;
 import com.serhii.iambackend.domain.model.User;
 import com.serhii.iambackend.domain.ports.UserRepositoryPort;
+import org.springframework.security.crypto.password.PasswordEncoder;
 import org.springframework.stereotype.Service;
 
 @Service
 public class LoginUserUseCaseImpl implements LoginUserUseCase {
 
     private final UserRepositoryPort userRepositoryPort;
+    private final PasswordEncoder passwordEncoder;
 
-    public LoginUserUseCaseImpl(UserRepositoryPort userRepositoryPort) {
+    public LoginUserUseCaseImpl(UserRepositoryPort userRepositoryPort, PasswordEncoder passwordEncoder) {
         this.userRepositoryPort = userRepositoryPort;
+        this.passwordEncoder = passwordEncoder;
     }
 
     @Override
@@ -22,7 +25,10 @@ public class LoginUserUseCaseImpl implements LoginUserUseCase {
                 .orElseThrow(() ->
                         new RuntimeException("Invalid credentials"));
 
-        if (!user.getPassword().equals(request.getPassword())) {
+        if (!passwordEncoder.matches(
+                request.getPassword(),
+                user.getPassword())) {
+
             throw new RuntimeException("Invalid credentials");
         }
 
