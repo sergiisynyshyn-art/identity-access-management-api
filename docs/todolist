@@ -196,3 +196,9 @@ dia 22
 ⬜ Probar register
 ⬜ Ver hash en PostgreSQL
 ⬜ Probar login
+dia 23
+⬜ Crear InvalidCredentialsException
+⬜ Sustituir RuntimeException
+⬜ Manejar excepción desde GlobalExceptionHandler
+⬜ Mostrar error visualmente en login.html
+⬜ Commit

@@ -104,8 +104,6 @@
             }
         );
 
-        const data = await response.json();
-
         if (!response.ok) {
 
             const error = await response.text();
@@ -116,6 +114,7 @@
             return;
         }
 
+        const data = await response.json();
 
         document.getElementById("message").innerText =
             "Bienvenido " + data.email;

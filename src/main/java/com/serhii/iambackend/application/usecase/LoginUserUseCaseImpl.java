@@ -6,6 +6,7 @@ import com.serhii.iambackend.domain.model.User;
 import com.serhii.iambackend.domain.ports.UserRepositoryPort;
 import org.springframework.security.crypto.password.PasswordEncoder;
 import org.springframework.stereotype.Service;
+import com.serhii.iambackend.domain.exception.InvalidCredentialsException;
 
 @Service
 public class LoginUserUseCaseImpl implements LoginUserUseCase {
@@ -21,15 +22,16 @@ public class LoginUserUseCaseImpl implements LoginUserUseCase {
     @Override
     public LoginResponse login(LoginRequest request) {
 
-        User user = userRepositoryPort.findByEmail(request.getEmail())
-                .orElseThrow(() ->
-                        new RuntimeException("Invalid credentials"));
+        User user = userRepositoryPort.findByEmail(
+                        request.getEmail())
+                .orElseThrow(
+                        InvalidCredentialsException::new);
 
         if (!passwordEncoder.matches(
                 request.getPassword(),
                 user.getPassword())) {
 
-            throw new RuntimeException("Invalid credentials");
+            throw new InvalidCredentialsException();
         }
 
         return LoginResponse.builder()
