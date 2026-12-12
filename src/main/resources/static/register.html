@@ -103,9 +103,28 @@
             }
         );
 
+        if (!response.ok) {
+
+            const error = await response.text();
+
+            const message =
+                document.getElementById("message");
+
+            message.style.color = "red";
+
+            message.innerText = error;
+
+            return;
+        }
+
         const data = await response.json();
 
-        document.getElementById("message").innerText =
+        const message =
+            document.getElementById("message");
+
+        message.style.color = "green";
+
+        message.innerText =
             "Usuario creado correctamente: " + data.email;
 
         document.getElementById("email").value = "";
